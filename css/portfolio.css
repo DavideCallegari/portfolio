@@ -332,24 +332,24 @@ a { color: inherit; }
 .video-page .media-open-link { margin-top: 5px; }
 
 /* Impaginazione dei cortometraggi e dei riconoscimenti. */
-.film-panel { background: var(--film-bg); padding: 8% 7%; }
-.film-panel .feature-heading { margin-bottom: 6%; }
+.film-panel { background: var(--film-bg); padding: 6.5% 7%; }
+.film-panel .feature-heading { margin-bottom: 4.5%; }
 .film-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8mm 5mm;
+    gap: 6mm 5mm;
     align-items: stretch;
 }
 .film-grid .media-card { display: flex; flex-direction: column; min-width: 0; }
 .film-grid .media-image-link { aspect-ratio: 16 / 9; flex: 0 0 auto; }
-.film-grid .media-credit { min-height: 11mm; }
+.film-grid .media-credit { min-height: 9.5mm; }
 .film-grid .media-open-link { margin-top: auto; padding-top: 2mm; align-self: flex-start; }
-.festival-block { margin-top: 8mm; padding-top: 5mm; }
-.festival-block > .eyebrow { margin-bottom: 4mm; }
+.festival-block { margin-top: 5.5mm; padding-top: 3.5mm; }
+.festival-block > .eyebrow { margin-bottom: 3mm; }
 .festival-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 3mm 5mm;
+    gap: 2.2mm 4.5mm;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -357,9 +357,9 @@ a { color: inherit; }
 .festival-list li {
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 1mm 2mm;
+    gap: 0.8mm 2mm;
     align-content: start;
-    padding-top: 2mm;
+    padding-top: 1.5mm;
     border-top: 1px solid rgba(183,150,96,.55);
     color: #555248;
     font: 500 7.1pt/1.25 var(--font-sans);
@@ -485,13 +485,13 @@ a { color: inherit; }
     .video-page .feature-heading { margin-bottom: 12mm; }
     .video-page .reel-grid { width: 84%; gap: 10mm 12%; }
     .video-page .reel-card .media-image-link { width: 35mm; max-width: none; }
-    .film-panel { padding: 9mm 8mm; }
-    .film-panel .feature-heading { margin-bottom: 7mm; }
-    .film-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7mm 5mm; }
-    .film-grid .media-credit { min-height: 11mm; }
+    .film-panel { padding: 7mm 8mm; }
+    .film-panel .feature-heading { margin-bottom: 5mm; }
+    .film-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5mm 5mm; }
+    .film-grid .media-credit { min-height: 9.5mm; }
     .film-grid .media-open-link { margin-top: auto; }
-    .festival-block { margin-top: 7mm; padding-top: 4mm; }
-    .festival-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5mm 4mm; }
+    .festival-block { margin-top: 5mm; padding-top: 3mm; }
+    .festival-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2mm 4mm; }
 
     .cover-contacts { padding: 5mm 5% 0; }
     .contact-column a,
